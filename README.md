@@ -1,4 +1,7 @@
 # EMBERFALL: Survive the Long Night
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/travallgar1122/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/travallgar1122/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 A top-down 2D survival game for the desktop browser. You wake on a small procedural island. By day you
 chop, mine and forage. Before dark you build a campfire, because wolves and, from day 2, shadow wraiths
@@ -38,3 +41,5 @@ EMBERFALL is an original game. Its name, world, creatures, code, art and sound w
 entry. Every picture is drawn with canvas paths and every sound is synthesised with WebAudio at run time.
 There are no image, audio, font or library files. `vendor/makefun-game.ts` and `LICENSE` (MIT) come from
 the make.fun kit.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=h0zvrf0h&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
